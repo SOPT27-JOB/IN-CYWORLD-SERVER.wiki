@@ -30,7 +30,7 @@ None
     "message": "Request 성공",
     "data": {
         "id": 4,
-        "imageUrl": "http://placeimg.com/640/640",
+        "imageUrl": "https://sopt-server-27.s3.ap-northeast-2.amazonaws.com/4.jpg",
         "videoUrl": "https://www.youtube.com/embed/YJCeL6gAPAU",
         "title" : "LV.4 우리가 GG 쳤어요..!",
         "guide": "(이걸 이렇게 맞춘다고? 그런데 그 일이 실제로 일어났습니다. 하라는 공부는 안하고 많이 놀았군요. 당신을 90년대생 밈 장인으로 인정합니다👍🏼)
