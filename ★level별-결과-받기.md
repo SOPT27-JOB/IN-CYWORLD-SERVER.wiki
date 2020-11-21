@@ -1,17 +1,16 @@
 
 |메소드 | 경로 | 설명 |
 |------------| -------|-----------|
-| GET | group/:groupIdx/manito	 | 마니또 결과 화면 |
-* 마니또 알고리즘 수행해서 마니또 정보 넣어주고, 값 가져오기
-* groupIdx는 특정 그룹 인덱스 값, 정수 값
+| GET | /:levelNum  | 레벨 별 결과 화면 |
+* level별 결과 받기
+* levelNum은 사용자의 레벨(유형 번호), 정수 값
 
 ### Request
 ## Request Header
 
 ```json
 {
-    "Content-Type": "application/json",
-    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9 ...",
+    "Content-Type": "application/json"
 }
 ```
 
