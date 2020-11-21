@@ -31,7 +31,7 @@ None
     "data": {
         "id": 4,
         "imageUrl": "http://placeimg.com/640/640",
-        "videoUrl": "https://www.youtube.com/watch?v=mnbxbkuR51k&ab_channel=NAIN%EB%82%98%EC%9D%B8",
+        "videoUrl": "https://www.youtube.com/embed/YJCeL6gAPAU",
         "text": "만렙!"
     }
 }
