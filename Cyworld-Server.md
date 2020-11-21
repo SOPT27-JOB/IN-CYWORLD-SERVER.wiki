@@ -1,5 +1,4 @@
-# Cyworld-Server 
-
+<br>
 ✅ <b>팀원: 김민지, 강준우 </b>
 
 ***
