@@ -5,9 +5,8 @@
 * level별 결과 받기
 * levelNum은 사용자의 레벨(유형 번호), 정수 값
 
-</br>
 
-##Request Header
+## Request Header
 
 ```json
 {
