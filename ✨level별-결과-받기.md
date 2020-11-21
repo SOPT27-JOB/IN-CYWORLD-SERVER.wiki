@@ -27,17 +27,12 @@ None
 {
     "status": 200,
     "success": true,
-    "message": "마니또 매칭 성공",
+    "message": "Request 성공",
     "data": {
-        "myManito": {
-            "userIdx": 2,
-            "id": "adka12df",
-            "pwd": "bobae123",
-            "name": "최상일",
-            "gender": "남자",
-            "profileMsg": "아~ 고기 먹고 싶다",
-            "profileImg": "https://~.amazonaws.com/~.png"
-        }
+        "id": 4,
+        "imageUrl": "http://placeimg.com/640/640",
+        "videoUrl": "https://www.youtube.com/watch?v=mnbxbkuR51k&ab_channel=NAIN%EB%82%98%EC%9D%B8",
+        "text": "만렙!"
     }
 }
 ```
